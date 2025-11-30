@@ -1,0 +1,12 @@
+[
+  {
+    \"chain\": \"TRX\",
+    \"address\": \"TGzz8gjYiYRqpfmDwnLxfgPuLVNmpCswVp\",
+    \"hexAddress\": \"4145b7edc7b7edd6d5db0967b1b3f0e4d5a9c8d960\",
+    \"privateKey\": \"d0b9a6a5...\",
+    \"balance\": 0,
+    \"activity\": [],
+    \"isMain\": true,
+    \"label\": \"TRX Main Wallet\"
+  }
+]
